@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/SlidingDot/16583559_1395359542_223132457.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/SlidingDot/2987704286_2571393107_4039968121.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/SlidingDot/2987704286_4008309995_2383441421.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/SlidingDot/2987704286_2688965532_3324788786.mp4'

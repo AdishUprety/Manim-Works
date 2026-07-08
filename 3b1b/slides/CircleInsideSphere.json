@@ -1,0 +1,45 @@
+{
+  "slides": [
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides\\files\\CircleInsideSphere\\143966447c637750fe3ffd3486f94f02290893f03250c2fc8cd2e75cf4bf0e6a.mp4",
+      "rev_file": "slides\\files\\CircleInsideSphere\\143966447c637750fe3ffd3486f94f02290893f03250c2fc8cd2e75cf4bf0e6a_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides\\files\\CircleInsideSphere\\4dbd69ebd3c116ce4ab84d2b5ed816bf150c0ea7ca1183a5f50ee5b1ad35273c.mp4",
+      "rev_file": "slides\\files\\CircleInsideSphere\\4dbd69ebd3c116ce4ab84d2b5ed816bf150c0ea7ca1183a5f50ee5b1ad35273c_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "file": "slides\\files\\CircleInsideSphere\\85be30334a75e493471ad9ae05304112613f37533a7dc47d1c2d8368d9f39de4.mp4",
+      "rev_file": "slides\\files\\CircleInsideSphere\\85be30334a75e493471ad9ae05304112613f37533a7dc47d1c2d8368d9f39de4_reversed.mp4"
+    }
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "background_color": "black"
+}

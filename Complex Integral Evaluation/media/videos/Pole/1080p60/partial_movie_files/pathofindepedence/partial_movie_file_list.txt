@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/16583559_228585679_223132457.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_2688965532_3404376489.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_335151350_2576504473.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_2688965532_2768592772.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_992777904_2265554922.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_762113056_4096404067.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_66011181_1861461309.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/Pole/1080p60/partial_movie_files/pathofindepedence/2987704286_2688965532_1964138698.mp4'

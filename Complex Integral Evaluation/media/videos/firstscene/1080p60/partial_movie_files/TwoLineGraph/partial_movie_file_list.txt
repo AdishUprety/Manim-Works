@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/16583559_3383192604_223132457.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_1337148571_1221759443.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_1432596116_3885669377.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_67439719_156986758.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_2688965532_1030594943.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_2368439184_3055226339.mp4'
+file 'file:C:/Users/Adish Uprety/Documents/Codebase/Manim/Complex Integral Evaluation/media/videos/firstscene/1080p60/partial_movie_files/TwoLineGraph/2987704286_2688965532_3273003158.mp4'
